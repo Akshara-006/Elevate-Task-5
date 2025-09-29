@@ -1,0 +1,11 @@
+Date,Region,Product,Sales
+2025-09-01,North,Widget A,1200
+2025-09-01,South,Widget B,950
+2025-09-02,East,Widget A,1100
+2025-09-02,West,Widget C,700
+2025-09-03,North,Widget B,1300
+2025-09-03,South,Widget C,850
+2025-09-04,East,Widget A,1250
+2025-09-04,West,Widget B,900
+2025-09-05,North,Widget C,1000
+2025-09-05,South,Widget A,1150
